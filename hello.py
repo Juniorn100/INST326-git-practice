@@ -3,3 +3,6 @@ def say_hello():
 
 def junior_rules():
     print("This is slight work lmao!")
+
+def say_goodbye():
+    print("Catch you later")
